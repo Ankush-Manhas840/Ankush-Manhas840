@@ -3,11 +3,11 @@
 <a href="https://ankush-manhas840.github.io/"><img src="assets/banner.svg" width="100%" alt="Ankush Manhas. AI/ML engineer: RAG, streaming ML and AI evaluation. Open to work." /></a>
 
 <img src="assets/menu-head.svg" width="100%" alt="Select a file to open" />
-<a href="#profile"><img src="assets/menu-1.svg" width="100%" alt="01 Profile" /></a>
-<a href="#projects"><img src="assets/menu-2.svg" width="100%" alt="02 Projects" /></a>
-<a href="#skills"><img src="assets/menu-3.svg" width="100%" alt="03 Skills" /></a>
-<a href="#experience"><img src="assets/menu-4.svg" width="100%" alt="04 Experience" /></a>
-<a href="#contact"><img src="assets/menu-5.svg" width="100%" alt="05 Contact" /></a>
+<a href="#user-content-profile"><img src="assets/menu-1.svg" width="100%" alt="01 Profile" /></a>
+<a href="#user-content-projects"><img src="assets/menu-2.svg" width="100%" alt="02 Projects" /></a>
+<a href="#user-content-skills"><img src="assets/menu-3.svg" width="100%" alt="03 Skills" /></a>
+<a href="#user-content-experience"><img src="assets/menu-4.svg" width="100%" alt="04 Experience" /></a>
+<a href="#user-content-contact"><img src="assets/menu-5.svg" width="100%" alt="05 Contact" /></a>
 <a href="https://ankush-manhas840.github.io/"><img src="assets/menu-6.svg" width="100%" alt="06 Full experience: the portfolio site with music and sound" /></a>
 
 </div>
